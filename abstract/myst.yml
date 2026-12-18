@@ -40,13 +40,11 @@ project:
     - inversion
     - self-demagnetization
     - mineral exploration
-site:
-  template: article-theme
-  actions:
+  downloads:
     - title: pdf
       url: presentation/weis_2023.pdf
-      static: true
     - title: Poster
       url: presentation/JW_SEGImage.pdf
-      static: true
+site:
+  template: article-theme
   # domains: []
